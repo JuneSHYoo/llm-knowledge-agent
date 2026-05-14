@@ -1,0 +1,270 @@
+[
+  {
+    "id": "source:src-paper-rag-2020",
+    "type": "KnowledgeSource",
+    "name": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "source_type": "paper",
+    "url": "https://arxiv.org/abs/2005.11401",
+    "summary": "RAG의 대표적인 초기 논문으로, 생성 모델이 외부 지식 인덱스를 검색해 답변 품질과 근거성을 높이는 접근을 설명한다.",
+    "properties": {
+      "source_id": "src-paper-rag-2020"
+    }
+  },
+  {
+    "id": "concept:rag",
+    "type": "Concept",
+    "name": "RAG",
+    "source_type": null,
+    "url": null,
+    "summary": "",
+    "properties": {}
+  },
+  {
+    "id": "concept:embedding",
+    "type": "Concept",
+    "name": "Embedding",
+    "source_type": null,
+    "url": null,
+    "summary": "",
+    "properties": {}
+  },
+  {
+    "id": "concept:vector-search",
+    "type": "Concept",
+    "name": "Vector Search",
+    "source_type": null,
+    "url": null,
+    "summary": "",
+    "properties": {}
+  },
+  {
+    "id": "concept:retriever",
+    "type": "Concept",
+    "name": "Retriever",
+    "source_type": null,
+    "url": null,
+    "summary": "",
+    "properties": {}
+  },
+  {
+    "id": "concept:generation",
+    "type": "Concept",
+    "name": "Generation",
+    "source_type": null,
+    "url": null,
+    "summary": "",
+    "properties": {}
+  },
+  {
+    "id": "source:src-paper-graphrag-2024",
+    "type": "KnowledgeSource",
+    "name": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
+    "source_type": "paper",
+    "url": "https://arxiv.org/abs/2404.16130",
+    "summary": "문서 집합에서 엔터티와 관계를 추출해 그래프를 만들고, 전역 질문에 답하기 위한 GraphRAG 접근을 제안한다.",
+    "properties": {
+      "source_id": "src-paper-graphrag-2024"
+    }
+  },
+  {
+    "id": "concept:graphrag",
+    "type": "Concept",
+    "name": "GraphRAG",
+    "source_type": null,
+    "url": null,
+    "summary": "",
+    "properties": {}
+  },
+  {
+    "id": "concept:knowledge-graph",
+    "type": "Concept",
+    "name": "Knowledge Graph",
+    "source_type": null,
+    "url": null,
+    "summary": "",
+    "properties": {}
+  },
+  {
+    "id": "concept:entity-extraction",
+    "type": "Concept",
+    "name": "Entity Extraction",
+    "source_type": null,
+    "url": null,
+    "summary": "",
+    "properties": {}
+  },
+  {
+    "id": "concept:summarization",
+    "type": "Concept",
+    "name": "Summarization",
+    "source_type": null,
+    "url": null,
+    "summary": "",
+    "properties": {}
+  },
+  {
+    "id": "source:src-doc-ms-graphrag",
+    "type": "KnowledgeSource",
+    "name": "Microsoft GraphRAG Documentation",
+    "source_type": "documentation",
+    "url": "https://microsoft.github.io/graphrag/",
+    "summary": "GraphRAG 인덱싱과 질의 흐름을 설명하는 공식 문서로, 비정형 텍스트에서 구조화된 그래프 데이터를 만드는 방식을 다룬다.",
+    "properties": {
+      "source_id": "src-doc-ms-graphrag"
+    }
+  },
+  {
+    "id": "concept:indexing",
+    "type": "Concept",
+    "name": "Indexing",
+    "source_type": null,
+    "url": null,
+    "summary": "",
+    "properties": {}
+  },
+  {
+    "id": "concept:community-detection",
+    "type": "Concept",
+    "name": "Community Detection",
+    "source_type": null,
+    "url": null,
+    "summary": "",
+    "properties": {}
+  },
+  {
+    "id": "source:src-doc-openai-embeddings",
+    "type": "KnowledgeSource",
+    "name": "Vector Embeddings - OpenAI API",
+    "source_type": "documentation",
+    "url": "https://platform.openai.com/docs/guides/embeddings",
+    "summary": "텍스트를 벡터 표현으로 변환하고 검색, 군집화, 추천 같은 작업에 활용하는 임베딩 개념과 API 사용 맥락을 설명한다.",
+    "properties": {
+      "source_id": "src-doc-openai-embeddings"
+    }
+  },
+  {
+    "id": "concept:semantic-search",
+    "type": "Concept",
+    "name": "Semantic Search",
+    "source_type": null,
+    "url": null,
+    "summary": "",
+    "properties": {}
+  },
+  {
+    "id": "source:src-doc-langchain-agents",
+    "type": "KnowledgeSource",
+    "name": "Agents - LangChain Documentation",
+    "source_type": "documentation",
+    "url": "https://docs.langchain.com/oss/python/langchain-agents",
+    "summary": "LLM이 도구를 선택하고 반복적으로 작업을 수행하는 Agent 구조와 그래프 기반 실행 흐름을 설명한다.",
+    "properties": {
+      "source_id": "src-doc-langchain-agents"
+    }
+  },
+  {
+    "id": "concept:agent",
+    "type": "Concept",
+    "name": "Agent",
+    "source_type": null,
+    "url": null,
+    "summary": "",
+    "properties": {}
+  },
+  {
+    "id": "concept:tool-use",
+    "type": "Concept",
+    "name": "Tool Use",
+    "source_type": null,
+    "url": null,
+    "summary": "",
+    "properties": {}
+  },
+  {
+    "id": "concept:react",
+    "type": "Concept",
+    "name": "ReAct",
+    "source_type": null,
+    "url": null,
+    "summary": "",
+    "properties": {}
+  },
+  {
+    "id": "concept:graph",
+    "type": "Concept",
+    "name": "Graph",
+    "source_type": null,
+    "url": null,
+    "summary": "",
+    "properties": {}
+  },
+  {
+    "id": "concept:llm-application",
+    "type": "Concept",
+    "name": "LLM Application",
+    "source_type": null,
+    "url": null,
+    "summary": "",
+    "properties": {}
+  },
+  {
+    "id": "source:src-blog-mongodb-graphrag",
+    "type": "KnowledgeSource",
+    "name": "GraphRAG with MongoDB Atlas: Integrating Knowledge Graphs with LLMs",
+    "source_type": "blog",
+    "url": "https://www.mongodb.com/blog/post/graphrag-mongodb-atlas-integrating-knowledge-graphs-with-llms",
+    "summary": "GraphRAG가 벡터 기반 RAG에 지식 그래프를 결합해 관계 기반 검색과 추론을 강화하는 방식을 소개한다.",
+    "properties": {
+      "source_id": "src-blog-mongodb-graphrag"
+    }
+  },
+  {
+    "id": "concept:llm",
+    "type": "Concept",
+    "name": "LLM",
+    "source_type": null,
+    "url": null,
+    "summary": "",
+    "properties": {}
+  },
+  {
+    "id": "source:src-blog-nvidia-llm-kg",
+    "type": "KnowledgeSource",
+    "name": "Insights, Techniques, and Evaluation for LLM-Driven Knowledge Graphs",
+    "source_type": "blog",
+    "url": "https://developer.nvidia.com/blog/?p=93677",
+    "summary": "LLM을 활용해 지식 그래프를 구축하고 평가하는 방법을 다루며, 그래프 기반 검색과 추론의 실무적 고려사항을 정리한다.",
+    "properties": {
+      "source_id": "src-blog-nvidia-llm-kg"
+    }
+  },
+  {
+    "id": "concept:evaluation",
+    "type": "Concept",
+    "name": "Evaluation",
+    "source_type": null,
+    "url": null,
+    "summary": "",
+    "properties": {}
+  },
+  {
+    "id": "source:src-youtube-rag-explained",
+    "type": "KnowledgeSource",
+    "name": "RAG Explained: How Retrieval Augmented Generation Actually Works",
+    "source_type": "youtube",
+    "url": "https://www.youtube.com/watch?v=vT-DpLvf29Q",
+    "summary": "RAG의 핵심 흐름인 문서 수집, 청킹, 임베딩, 벡터 검색, 생성 단계를 입문 관점에서 설명하는 영상 자료다.",
+    "properties": {
+      "source_id": "src-youtube-rag-explained"
+    }
+  },
+  {
+    "id": "concept:chunking",
+    "type": "Concept",
+    "name": "Chunking",
+    "source_type": null,
+    "url": null,
+    "summary": "",
+    "properties": {}
+  }
+]

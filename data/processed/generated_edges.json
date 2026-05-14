@@ -1,0 +1,353 @@
+[
+  {
+    "id": "source:src-paper-rag-2020:HAS_CONCEPT:concept:rag",
+    "source": "source:src-paper-rag-2020",
+    "target": "concept:rag",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-paper-rag-2020:HAS_CONCEPT:concept:embedding",
+    "source": "source:src-paper-rag-2020",
+    "target": "concept:embedding",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-paper-rag-2020:HAS_CONCEPT:concept:vector-search",
+    "source": "source:src-paper-rag-2020",
+    "target": "concept:vector-search",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-paper-rag-2020:HAS_CONCEPT:concept:retriever",
+    "source": "source:src-paper-rag-2020",
+    "target": "concept:retriever",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-paper-rag-2020:HAS_CONCEPT:concept:generation",
+    "source": "source:src-paper-rag-2020",
+    "target": "concept:generation",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-paper-graphrag-2024:HAS_CONCEPT:concept:graphrag",
+    "source": "source:src-paper-graphrag-2024",
+    "target": "concept:graphrag",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-paper-graphrag-2024:HAS_CONCEPT:concept:rag",
+    "source": "source:src-paper-graphrag-2024",
+    "target": "concept:rag",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-paper-graphrag-2024:HAS_CONCEPT:concept:knowledge-graph",
+    "source": "source:src-paper-graphrag-2024",
+    "target": "concept:knowledge-graph",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-paper-graphrag-2024:HAS_CONCEPT:concept:entity-extraction",
+    "source": "source:src-paper-graphrag-2024",
+    "target": "concept:entity-extraction",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-paper-graphrag-2024:HAS_CONCEPT:concept:summarization",
+    "source": "source:src-paper-graphrag-2024",
+    "target": "concept:summarization",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-doc-ms-graphrag:HAS_CONCEPT:concept:graphrag",
+    "source": "source:src-doc-ms-graphrag",
+    "target": "concept:graphrag",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-doc-ms-graphrag:HAS_CONCEPT:concept:knowledge-graph",
+    "source": "source:src-doc-ms-graphrag",
+    "target": "concept:knowledge-graph",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-doc-ms-graphrag:HAS_CONCEPT:concept:indexing",
+    "source": "source:src-doc-ms-graphrag",
+    "target": "concept:indexing",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-doc-ms-graphrag:HAS_CONCEPT:concept:rag",
+    "source": "source:src-doc-ms-graphrag",
+    "target": "concept:rag",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-doc-ms-graphrag:HAS_CONCEPT:concept:community-detection",
+    "source": "source:src-doc-ms-graphrag",
+    "target": "concept:community-detection",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-doc-openai-embeddings:HAS_CONCEPT:concept:embedding",
+    "source": "source:src-doc-openai-embeddings",
+    "target": "concept:embedding",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-doc-openai-embeddings:HAS_CONCEPT:concept:vector-search",
+    "source": "source:src-doc-openai-embeddings",
+    "target": "concept:vector-search",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-doc-openai-embeddings:HAS_CONCEPT:concept:semantic-search",
+    "source": "source:src-doc-openai-embeddings",
+    "target": "concept:semantic-search",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-doc-openai-embeddings:HAS_CONCEPT:concept:rag",
+    "source": "source:src-doc-openai-embeddings",
+    "target": "concept:rag",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-doc-langchain-agents:HAS_CONCEPT:concept:agent",
+    "source": "source:src-doc-langchain-agents",
+    "target": "concept:agent",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-doc-langchain-agents:HAS_CONCEPT:concept:tool-use",
+    "source": "source:src-doc-langchain-agents",
+    "target": "concept:tool-use",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-doc-langchain-agents:HAS_CONCEPT:concept:react",
+    "source": "source:src-doc-langchain-agents",
+    "target": "concept:react",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-doc-langchain-agents:HAS_CONCEPT:concept:graph",
+    "source": "source:src-doc-langchain-agents",
+    "target": "concept:graph",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-doc-langchain-agents:HAS_CONCEPT:concept:llm-application",
+    "source": "source:src-doc-langchain-agents",
+    "target": "concept:llm-application",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-blog-mongodb-graphrag:HAS_CONCEPT:concept:graphrag",
+    "source": "source:src-blog-mongodb-graphrag",
+    "target": "concept:graphrag",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-blog-mongodb-graphrag:HAS_CONCEPT:concept:knowledge-graph",
+    "source": "source:src-blog-mongodb-graphrag",
+    "target": "concept:knowledge-graph",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-blog-mongodb-graphrag:HAS_CONCEPT:concept:rag",
+    "source": "source:src-blog-mongodb-graphrag",
+    "target": "concept:rag",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-blog-mongodb-graphrag:HAS_CONCEPT:concept:vector-search",
+    "source": "source:src-blog-mongodb-graphrag",
+    "target": "concept:vector-search",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-blog-mongodb-graphrag:HAS_CONCEPT:concept:llm",
+    "source": "source:src-blog-mongodb-graphrag",
+    "target": "concept:llm",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-blog-nvidia-llm-kg:HAS_CONCEPT:concept:knowledge-graph",
+    "source": "source:src-blog-nvidia-llm-kg",
+    "target": "concept:knowledge-graph",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-blog-nvidia-llm-kg:HAS_CONCEPT:concept:llm",
+    "source": "source:src-blog-nvidia-llm-kg",
+    "target": "concept:llm",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-blog-nvidia-llm-kg:HAS_CONCEPT:concept:graphrag",
+    "source": "source:src-blog-nvidia-llm-kg",
+    "target": "concept:graphrag",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-blog-nvidia-llm-kg:HAS_CONCEPT:concept:entity-extraction",
+    "source": "source:src-blog-nvidia-llm-kg",
+    "target": "concept:entity-extraction",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-blog-nvidia-llm-kg:HAS_CONCEPT:concept:evaluation",
+    "source": "source:src-blog-nvidia-llm-kg",
+    "target": "concept:evaluation",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-youtube-rag-explained:HAS_CONCEPT:concept:rag",
+    "source": "source:src-youtube-rag-explained",
+    "target": "concept:rag",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-youtube-rag-explained:HAS_CONCEPT:concept:embedding",
+    "source": "source:src-youtube-rag-explained",
+    "target": "concept:embedding",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-youtube-rag-explained:HAS_CONCEPT:concept:vector-search",
+    "source": "source:src-youtube-rag-explained",
+    "target": "concept:vector-search",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-youtube-rag-explained:HAS_CONCEPT:concept:chunking",
+    "source": "source:src-youtube-rag-explained",
+    "target": "concept:chunking",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  },
+  {
+    "id": "source:src-youtube-rag-explained:HAS_CONCEPT:concept:llm",
+    "source": "source:src-youtube-rag-explained",
+    "target": "concept:llm",
+    "type": "HAS_CONCEPT",
+    "properties": {
+      "origin": "data/raw/sources.json"
+    }
+  }
+]

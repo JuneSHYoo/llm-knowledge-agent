@@ -1,0 +1,1 @@
+"""Minimal graph transformation package."""
